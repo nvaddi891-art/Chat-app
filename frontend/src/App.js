@@ -4,7 +4,7 @@ import io from "socket.io-client";
 import Chat from "./Chat";
 
 const socket = io.connect(
-  "http://localhost:5000"
+  "https://chat-app-backend-3abx.onrender.com"
 );
 
 function App() {
